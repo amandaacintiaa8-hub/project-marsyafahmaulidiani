@@ -1,0 +1,495 @@
+/* ========================================
+   KALCER FASHION
+   Stylesheet utama untuk semua halaman
+======================================== */
+
+/* 1. RESET & DASAR */
+@import url('c:\Users\putri\Downloads\photo-1523398002811-999ca8dec234.jpeg');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f7f7f7;
+    color: #111;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 2. NAVIGASI */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    min-height: 76px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    padding: 18px 4%;
+    border-bottom: 1px solid #eee;
+    background: #fff;
+}
+
+.logo {
+    font-size: 27px;
+    font-style: italic;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 26px;
+}
+
+.navbar nav a {
+    padding: 10px 12px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background 0.2s, color 0.2s;
+}
+
+.navbar nav a:hover {
+    background: #111;
+    color: #fff;
+}
+
+.cart {
+    font-size: 22px;
+}
+
+/* 3. TOMBOL & CONTAINER */
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.btn,
+.small-btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 30px;
+    background: #080808;
+    color: #fff;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 700;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.btn {
+    padding: 13px 25px;
+}
+
+.small-btn {
+    margin-top: 5px;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.btn:hover,
+.small-btn:hover {
+    transform: translateY(-2px);
+    background: #333;
+}
+
+/* 4. HALAMAN HOME */
+.hero {
+    display: grid;
+    min-height: 390px;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    overflow: hidden;
+    background: #ededed;
+}
+
+.hero-copy {
+    max-width: 700px;
+    padding: 55px 8%;
+}
+
+.eyebrow {
+    margin-bottom: 16px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 82px);
+    font-style: italic;
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 0.9;
+}
+
+.hero h2 {
+    margin: 18px 0 25px;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.hero-image {
+    height: 390px;
+    background: url(../../photo-1523398002811-999ca8dec234.jpeg) center / cover;
+}
+
+/* 5. KATEGORI */
+.section {
+    padding: 28px 0;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #999;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+}
+
+.section-heading a {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+.category {
+    display: flex;
+    min-height: 120px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 15px;
+    background: #e9e9e9;
+    transition: transform 0.2s;
+}
+
+.category span {
+    font-size: 35px;
+}
+
+.category b {
+    font-size: 14px;
+}
+
+.category:hover,
+.product:hover {
+    transform: translateY(-3px);
+}
+
+/* 6. KARTU PRODUK */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.product {
+    overflow: hidden;
+    border: 1px solid #e7e7e7;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 3px 8px #0000000a;
+    transition: transform 0.2s;
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    background: #e8e8e8;
+    object-fit: cover;
+}
+
+.product-info {
+    display: grid;
+    gap: 7px;
+    padding: 14px;
+}
+
+.product-info h3,
+.product-info b {
+    font-size: 14px;
+}
+
+/* 7. PROMO */
+.promo {
+    margin: 25px 0 35px;
+    padding: 35px 5%;
+    border-radius: 16px;
+    background: linear-gradient(90deg, #050505, #333);
+    color: #fff;
+}
+
+.promo p {
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.promo h2 {
+    font-size: clamp(35px, 6vw, 65px);
+    font-style: italic;
+}
+
+.promo h3 {
+    margin: 8px 0 18px;
+}
+
+.light {
+    background: #fff;
+    color: #111;
+}
+
+/* 8. HALAMAN DALAM */
+.page {
+    min-height: 65vh;
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+.page h1 {
+    margin-bottom: 12px;
+    font-size: clamp(36px, 6vw, 58px);
+    font-weight: 900;
+}
+
+.intro {
+    margin-bottom: 30px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.about-panel,
+.contact-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 28px;
+    border-radius: 18px;
+    background: #fff;
+}
+
+.about-panel {
+    border-left: 7px solid #111;
+}
+
+.about-panel h2 {
+    font-size: 30px;
+}
+
+.about-panel p {
+    margin: 15px 0 25px;
+    color: #555;
+    line-height: 1.9;
+}
+
+.about-panel img {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* 9. HALAMAN SHOP & BEST SELLER */
+.shop .products,
+.bestseller .products {
+    margin-top: 25px;
+}
+
+.bestseller .page h1 {
+    font-style: italic;
+}
+
+.bestseller .product {
+    border-top: 4px solid #111;
+}
+
+.shop .product img,
+.bestseller .product img {
+    height: 260px;
+}
+
+/* 10. HALAMAN KONTAK */
+.contact-panel {
+    border-top: 5px solid #111;
+}
+
+.contact-panel h2 {
+    margin-bottom: 18px;
+}
+
+.contact-panel p {
+    margin: 14px 0;
+    color: #444;
+}
+
+.contact-panel form {
+    display: grid;
+    gap: 10px;
+}
+
+.contact-panel label {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.contact-panel input,
+.contact-panel textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.contact-panel textarea {
+    resize: vertical;
+}
+
+.contact-panel .btn {
+    width: max-content;
+}
+
+/* 11. FOOTER */
+footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 35px 5%;
+    background: #090909;
+    color: #fff;
+}
+
+footer h2 {
+    font-size: 34px;
+    font-style: italic;
+}
+
+footer h3 {
+    margin-bottom: 12px;
+}
+
+footer a {
+    display: block;
+    margin: 7px 0;
+    color: #ddd;
+    font-size: 13px;
+}
+
+footer p {
+    color: #ddd;
+    font-size: 13px;
+}
+
+.copyright {
+    grid-column: 1 / -1;
+    padding-top: 18px;
+    border-top: 1px solid #555;
+    text-align: center;
+}
+
+/* 12. RESPONSIVE TABLET */
+@media (max-width: 800px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        height: 230px;
+    }
+
+    .categories {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product img,
+    .shop .product img,
+    .bestseller .product img {
+        height: 190px;
+    }
+
+    .about-panel,
+    .contact-panel {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 13. RESPONSIVE HP */
+@media (max-width: 430px) {
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .products {
+        gap: 10px;
+    }
+
+    .product img,
+    .shop .product img,
+    .bestseller .product img {
+        height: 150px;
+    }
+
+    .product-info {
+        padding: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+    }
+
+    .copyright {
+        grid-column: 1;
+    }
+}
